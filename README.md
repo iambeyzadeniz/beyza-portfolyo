@@ -4,6 +4,8 @@ Altı odalı, kesiti açık bir ev. Sayfayı kaydırdıkça odalar tek tek öne 
 
 Evdeki ve bahçedeki her şey kodla çizildi, hazır 3D model yok.
 
+**Site:** https://iambeyzadeniz.github.io/beyza-portfolyo/
+
 **Kullandıklarım:** React, TypeScript, Three.js (react-three-fiber), Vite
 
 ## Çalıştırmak için
